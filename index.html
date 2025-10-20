@@ -835,15 +835,35 @@
             return response;
         }
 
-        // Data persistence using in-memory storage
-        const appData = {};
-
+        // Data persistence - Using cookies as an alternative to localStorage
         function saveData(key, value) {
-            appData[key] = value;
+            // Store in memory for current session
+            if (!window.appData) window.appData = {};
+            window.appData[key] = value;
+            
+            // Also save to cookie for persistence (simplified version)
+            document.cookie = `${encodeURIComponent(key)}=${encodeURIComponent(value)};path=/;max-age=31536000`;
         }
 
         function getData(key) {
-            return appData[key] || '';
+            // First check memory
+            if (window.appData && window.appData[key]) {
+                return window.appData[key];
+            }
+            
+            // Then check cookies
+            const cookies = document.cookie.split(';');
+            for (let cookie of cookies) {
+                const [cookieKey, cookieValue] = cookie.trim().split('=');
+                if (decodeURIComponent(cookieKey) === key) {
+                    const value = decodeURIComponent(cookieValue);
+                    // Store in memory too
+                    if (!window.appData) window.appData = {};
+                    window.appData[key] = value;
+                    return value;
+                }
+            }
+            return '';
         }
     </script>
 </body>
