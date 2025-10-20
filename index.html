@@ -23,231 +23,21 @@
             margin: 0 auto;
         }
 
-        /* Login/Signup Modal */
-        .auth-modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 1000;
-        }
-
-        .auth-modal.hidden {
-            display: none;
-        }
-
-        .auth-box {
-            background: white;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            max-width: 400px;
-            width: 90%;
-            animation: slideIn 0.3s;
-        }
-
-        @keyframes slideIn {
-            from {
-                opacity: 0;
-                transform: translateY(-30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .auth-box h2 {
-            color: #333;
-            margin-bottom: 25px;
-            text-align: center;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            color: #555;
-            font-weight: 500;
-        }
-
-        .form-group input {
-            width: 100%;
-            padding: 12px;
-            border: 2px solid #e0e0e0;
-            border-radius: 8px;
-            font-size: 15px;
-            transition: border-color 0.3s;
-        }
-
-        .form-group input:focus {
-            outline: none;
-            border-color: #667eea;
-        }
-
-        .auth-btn {
-            width: 100%;
-            padding: 14px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: transform 0.2s;
-            margin-bottom: 10px;
-        }
-
-        .auth-btn:hover {
-            transform: translateY(-2px);
-        }
-
-        .auth-toggle {
-            text-align: center;
-            color: #666;
-            margin-top: 15px;
-        }
-
-        .auth-toggle a {
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .auth-toggle a:hover {
-            text-decoration: underline;
-        }
-
-        /* Header with user info */
         header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            text-align: center;
             color: white;
             margin-bottom: 30px;
         }
 
-        .header-left h1 {
+        h1 {
             font-size: 2.5em;
-            margin-bottom: 5px;
+            margin-bottom: 10px;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
 
         .subtitle {
             font-size: 1.1em;
             opacity: 0.9;
-        }
-
-        .user-section {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            background: rgba(255, 255, 255, 0.2);
-            padding: 10px 20px;
-            border-radius: 25px;
-            backdrop-filter: blur(10px);
-        }
-
-        .user-name {
-            font-weight: bold;
-        }
-
-        .logout-btn {
-            background: rgba(255, 255, 255, 0.3);
-            border: none;
-            padding: 8px 16px;
-            border-radius: 15px;
-            color: white;
-            cursor: pointer;
-            font-weight: 500;
-            transition: background 0.3s;
-        }
-
-        .logout-btn:hover {
-            background: rgba(255, 255, 255, 0.4);
-        }
-
-        /* Chat History Sidebar */
-        .main-content {
-            display: flex;
-            gap: 20px;
-        }
-
-        .sidebar {
-            width: 280px;
-            background: white;
-            border-radius: 15px;
-            padding: 20px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-            max-height: calc(100vh - 180px);
-            overflow-y: auto;
-        }
-
-        .sidebar h3 {
-            color: #333;
-            margin-bottom: 15px;
-            font-size: 1.2em;
-        }
-
-        .new-chat-btn {
-            width: 100%;
-            padding: 12px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-weight: bold;
-            cursor: pointer;
-            margin-bottom: 20px;
-            transition: transform 0.2s;
-        }
-
-        .new-chat-btn:hover {
-            transform: translateY(-2px);
-        }
-
-        .chat-history-item {
-            padding: 12px;
-            background: #f5f5f5;
-            border-radius: 8px;
-            margin-bottom: 10px;
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-
-        .chat-history-item:hover {
-            background: #e8e8e8;
-        }
-
-        .chat-history-item.active {
-            background: #667eea;
-            color: white;
-        }
-
-        .chat-title {
-            font-weight: 500;
-            margin-bottom: 4px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .chat-date {
-            font-size: 0.85em;
-            opacity: 0.7;
-        }
-
-        .chat-area {
-            flex: 1;
         }
 
         .input-section {
@@ -419,332 +209,98 @@
             opacity: 0.8;
         }
 
-        @media (max-width: 1024px) {
-            .main-content {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                max-height: 200px;
-            }
-        }
-
         @media (max-width: 768px) {
-            .header-left h1 {
+            h1 {
                 font-size: 1.8em;
             }
             
             .responses-grid {
                 grid-template-columns: 1fr;
             }
-
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
         }
     </style>
 </head>
 <body>
-    <!-- Login/Signup Modal -->
-    <div class="auth-modal" id="authModal">
-        <div class="auth-box">
-            <h2 id="authTitle">Login to Multi-AI Chat</h2>
-            <form id="authForm">
-                <div class="form-group">
-                    <label for="username">Username</label>
-                    <input type="text" id="username" required>
-                </div>
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" required>
-                </div>
-                <div class="form-group" id="emailGroup" style="display: none;">
-                    <label for="email">Email (optional)</label>
-                    <input type="email" id="email">
-                </div>
-                <button type="submit" class="auth-btn" id="authSubmitBtn">Login</button>
-            </form>
-            <div class="auth-toggle">
-                <span id="toggleText">Don't have an account?</span>
-                <a href="#" id="toggleLink">Sign up</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Main App -->
-    <div class="container" id="mainApp" style="display: none;">
+    <div class="container">
         <header>
-            <div class="header-left">
-                <h1>🤖 Multi-AI Chat</h1>
-                <p class="subtitle">Ask multiple AI models simultaneously</p>
-            </div>
-            <div class="user-section">
-                <span class="user-name" id="displayUsername"></span>
-                <button class="logout-btn" id="logoutBtn">Logout</button>
-            </div>
+            <h1>🤖 Multi-AI Chat</h1>
+            <p class="subtitle">Ask multiple AI models simultaneously and compare their responses</p>
         </header>
 
-        <div class="main-content">
-            <!-- Sidebar with chat history -->
-            <div class="sidebar">
-                <h3>Chat History</h3>
-                <button class="new-chat-btn" id="newChatBtn">+ New Chat</button>
-                <div id="chatHistory"></div>
-            </div>
-
-            <!-- Main chat area -->
-            <div class="chat-area">
-                <div class="input-section">
-                    <textarea 
-                        class="prompt-box" 
-                        id="promptInput" 
-                        placeholder="Enter your prompt here... Ask a question, request code, or start a conversation!"
-                    ></textarea>
-                    
-                    <div class="controls">
-                        <div class="ai-selector">
-                            <label class="ai-checkbox">
-                                <input type="checkbox" value="gpt4" checked>
-                                <span>GPT-4</span>
-                            </label>
-                            <label class="ai-checkbox">
-                                <input type="checkbox" value="claude" checked>
-                                <span>Claude</span>
-                            </label>
-                            <label class="ai-checkbox">
-                                <input type="checkbox" value="gemini" checked>
-                                <span>Gemini</span>
-                            </label>
-                            <label class="ai-checkbox">
-                                <input type="checkbox" value="llama">
-                                <span>Llama</span>
-                            </label>
-                            <label class="ai-checkbox">
-                                <input type="checkbox" value="mistral">
-                                <span>Mistral</span>
-                            </label>
-                        </div>
-                        <button class="send-btn" id="sendBtn">Send to AIs</button>
-                    </div>
+        <div class="input-section">
+            <textarea 
+                class="prompt-box" 
+                id="promptInput" 
+                placeholder="Enter your prompt here... Ask a question, request code, or start a conversation!"
+            ></textarea>
+            
+            <div class="controls">
+                <div class="ai-selector">
+                    <label class="ai-checkbox">
+                        <input type="checkbox" value="gpt4" checked>
+                        <span>GPT-4</span>
+                    </label>
+                    <label class="ai-checkbox">
+                        <input type="checkbox" value="claude" checked>
+                        <span>Claude</span>
+                    </label>
+                    <label class="ai-checkbox">
+                        <input type="checkbox" value="gemini" checked>
+                        <span>Gemini</span>
+                    </label>
+                    <label class="ai-checkbox">
+                        <input type="checkbox" value="llama">
+                        <span>Llama</span>
+                    </label>
+                    <label class="ai-checkbox">
+                        <input type="checkbox" value="mistral">
+                        <span>Mistral</span>
+                    </label>
                 </div>
-
-                <div class="responses-grid" id="responsesGrid">
-                    <div class="no-responses">Select AI models and send a prompt to see responses here</div>
-                </div>
+                <button class="send-btn" id="sendBtn">Send to AIs</button>
             </div>
+        </div>
+
+        <div class="responses-grid" id="responsesGrid">
+            <div class="no-responses">Select AI models and send a prompt to see responses here</div>
         </div>
     </div>
 
     <script>
-        // App State
-        let currentUser = null;
-        let currentChatId = null;
-        let chats = {};
-
         const aiConfigs = {
-            gpt4: { name: 'GPT-4', color: '#10a37f', icon: 'G' },
-            claude: { name: 'Claude', color: '#d97757', icon: 'C' },
-            gemini: { name: 'Gemini', color: '#4285f4', icon: 'G' },
-            llama: { name: 'Llama', color: '#0668e1', icon: 'L' },
-            mistral: { name: 'Mistral', color: '#f2910a', icon: 'M' }
+            gpt4: {
+                name: 'GPT-4',
+                color: '#10a37f',
+                icon: 'G'
+            },
+            claude: {
+                name: 'Claude',
+                color: '#d97757',
+                icon: 'C'
+            },
+            gemini: {
+                name: 'Gemini',
+                color: '#4285f4',
+                icon: 'G'
+            },
+            llama: {
+                name: 'Llama',
+                color: '#0668e1',
+                icon: 'L'
+            },
+            mistral: {
+                name: 'Mistral',
+                color: '#f2910a',
+                icon: 'M'
+            }
         };
 
-        // Initialize
-        document.addEventListener('DOMContentLoaded', () => {
-            loadUserSession();
-            setupEventListeners();
-        });
+        const sendBtn = document.getElementById('sendBtn');
+        const promptInput = document.getElementById('promptInput');
+        const responsesGrid = document.getElementById('responsesGrid');
 
-        function setupEventListeners() {
-            // Auth events
-            document.getElementById('authForm').addEventListener('submit', handleAuth);
-            document.getElementById('toggleLink').addEventListener('click', toggleAuthMode);
-            document.getElementById('logoutBtn').addEventListener('click', logout);
-            
-            // Chat events
-            document.getElementById('sendBtn').addEventListener('click', sendMessage);
-            document.getElementById('newChatBtn').addEventListener('click', createNewChat);
-            document.getElementById('promptInput').addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' && !e.shiftKey) {
-                    e.preventDefault();
-                    sendMessage();
-                }
-            });
-        }
-
-        // Authentication
-        function handleAuth(e) {
-            e.preventDefault();
-            const username = document.getElementById('username').value.trim();
-            const password = document.getElementById('password').value;
-            const isSignup = document.getElementById('authSubmitBtn').textContent === 'Sign Up';
-
-            if (isSignup) {
-                signup(username, password);
-            } else {
-                login(username, password);
-            }
-        }
-
-        function login(username, password) {
-            const users = JSON.parse(getData('users')) || {};
-            
-            if (users[username] && users[username].password === password) {
-                currentUser = username;
-                saveData('currentUser', username);
-                loadUserChats();
-                showMainApp();
-            } else {
-                alert('Invalid username or password!');
-            }
-        }
-
-        function signup(username, password) {
-            const users = JSON.parse(getData('users')) || {};
-            
-            if (users[username]) {
-                alert('Username already exists!');
-                return;
-            }
-
-            users[username] = {
-                password: password,
-                email: document.getElementById('email').value,
-                createdAt: new Date().toISOString()
-            };
-
-            saveData('users', JSON.stringify(users));
-            login(username, password);
-        }
-
-        function logout() {
-            currentUser = null;
-            currentChatId = null;
-            chats = {};
-            saveData('currentUser', '');
-            document.getElementById('authModal').classList.remove('hidden');
-            document.getElementById('mainApp').style.display = 'none';
-        }
-
-        function toggleAuthMode(e) {
-            e.preventDefault();
-            const isLogin = document.getElementById('authSubmitBtn').textContent === 'Login';
-            
-            if (isLogin) {
-                document.getElementById('authTitle').textContent = 'Sign Up for Multi-AI Chat';
-                document.getElementById('authSubmitBtn').textContent = 'Sign Up';
-                document.getElementById('emailGroup').style.display = 'block';
-                document.getElementById('toggleText').textContent = 'Already have an account?';
-                document.getElementById('toggleLink').textContent = 'Login';
-            } else {
-                document.getElementById('authTitle').textContent = 'Login to Multi-AI Chat';
-                document.getElementById('authSubmitBtn').textContent = 'Login';
-                document.getElementById('emailGroup').style.display = 'none';
-                document.getElementById('toggleText').textContent = "Don't have an account?";
-                document.getElementById('toggleLink').textContent = 'Sign up';
-            }
-        }
-
-        function loadUserSession() {
-            const savedUser = getData('currentUser');
-            if (savedUser) {
-                currentUser = savedUser;
-                loadUserChats();
-                showMainApp();
-            }
-        }
-
-        function showMainApp() {
-            document.getElementById('authModal').classList.add('hidden');
-            document.getElementById('mainApp').style.display = 'block';
-            document.getElementById('displayUsername').textContent = currentUser;
-            createNewChat();
-        }
-
-        // Chat Management
-        function loadUserChats() {
-            const savedChats = getData(`chats_${currentUser}`);
-            chats = savedChats ? JSON.parse(savedChats) : {};
-        }
-
-        function saveUserChats() {
-            saveData(`chats_${currentUser}`, JSON.stringify(chats));
-        }
-
-        function createNewChat() {
-            currentChatId = 'chat_' + Date.now();
-            chats[currentChatId] = {
-                title: 'New Chat',
-                messages: [],
-                createdAt: new Date().toISOString()
-            };
-            saveUserChats();
-            document.getElementById('promptInput').value = '';
-            document.getElementById('responsesGrid').innerHTML = '<div class="no-responses">Select AI models and send a prompt to see responses here</div>';
-            renderChatHistory();
-        }
-
-        function renderChatHistory() {
-            const historyDiv = document.getElementById('chatHistory');
-            const chatList = Object.entries(chats).sort((a, b) => 
-                new Date(b[1].createdAt) - new Date(a[1].createdAt)
-            );
-
-            if (chatList.length === 0) {
-                historyDiv.innerHTML = '<div style="text-align: center; color: #999; padding: 20px;">No chats yet</div>';
-                return;
-            }
-
-            historyDiv.innerHTML = chatList.map(([id, chat]) => `
-                <div class="chat-history-item ${id === currentChatId ? 'active' : ''}" onclick="loadChat('${id}')">
-                    <div class="chat-title">${chat.title}</div>
-                    <div class="chat-date">${new Date(chat.createdAt).toLocaleDateString()}</div>
-                </div>
-            `).join('');
-        }
-
-        function loadChat(chatId) {
-            currentChatId = chatId;
-            const chat = chats[chatId];
-            
-            if (chat.messages.length > 0) {
-                const lastMessage = chat.messages[chat.messages.length - 1];
-                document.getElementById('promptInput').value = lastMessage.prompt;
-                displaySavedResponses(lastMessage);
-            } else {
-                document.getElementById('promptInput').value = '';
-                document.getElementById('responsesGrid').innerHTML = '<div class="no-responses">Select AI models and send a prompt to see responses here</div>';
-            }
-            
-            renderChatHistory();
-        }
-
-        function displaySavedResponses(message) {
-            const responsesGrid = document.getElementById('responsesGrid');
-            responsesGrid.innerHTML = '';
-
-            Object.entries(message.responses).forEach(([aiId, response]) => {
-                const config = aiConfigs[aiId];
-                const card = document.createElement('div');
-                card.className = 'ai-response';
-                card.innerHTML = `
-                    <div class="ai-header">
-                        <div class="ai-icon" style="background-color: ${config.color}">
-                            ${config.icon}
-                        </div>
-                        <div class="ai-name">${config.name}</div>
-                    </div>
-                    <div class="ai-content">${response}</div>
-                `;
-                responsesGrid.appendChild(card);
-            });
-        }
-
-        // Send Message
-        async function sendMessage() {
-            const prompt = document.getElementById('promptInput').value.trim();
+        sendBtn.addEventListener('click', async () => {
+            const prompt = promptInput.value.trim();
             if (!prompt) {
                 alert('Please enter a prompt!');
                 return;
@@ -758,45 +314,24 @@
                 return;
             }
 
-            const sendBtn = document.getElementById('sendBtn');
             sendBtn.disabled = true;
             sendBtn.textContent = 'Processing...';
-            
-            const responsesGrid = document.getElementById('responsesGrid');
             responsesGrid.innerHTML = '';
 
-            // Create response cards
+            // Create response cards for each selected AI
             selectedAIs.forEach(aiId => {
                 const config = aiConfigs[aiId];
                 const card = createResponseCard(aiId, config);
                 responsesGrid.appendChild(card);
             });
 
-            // Get responses
-            const responses = {};
-            const promises = selectedAIs.map(async aiId => {
-                const response = await simulateAIResponse(aiId, prompt);
-                responses[aiId] = response;
-            });
-            
+            // Simulate API calls to each AI
+            const promises = selectedAIs.map(aiId => simulateAIResponse(aiId, prompt));
             await Promise.all(promises);
-
-            // Save to chat history
-            const chat = chats[currentChatId];
-            const chatTitle = prompt.substring(0, 50) + (prompt.length > 50 ? '...' : '');
-            chat.title = chatTitle;
-            chat.messages.push({
-                prompt: prompt,
-                responses: responses,
-                timestamp: new Date().toISOString()
-            });
-            
-            saveUserChats();
-            renderChatHistory();
 
             sendBtn.disabled = false;
             sendBtn.textContent = 'Send to AIs';
-        }
+        });
 
         function createResponseCard(aiId, config) {
             const card = document.createElement('div');
@@ -817,9 +352,13 @@
         }
 
         async function simulateAIResponse(aiId, prompt) {
+            // Simulate different response times
             const delay = Math.random() * 2000 + 1000;
             await new Promise(resolve => setTimeout(resolve, delay));
 
+            const contentDiv = document.querySelector(`#response-${aiId} .ai-content`);
+            
+            // Generate simulated responses
             const responses = {
                 gpt4: `Based on your query: "${prompt}"\n\nGPT-4 provides a comprehensive analysis considering multiple perspectives. This response demonstrates advanced reasoning capabilities and contextual understanding.\n\nKey points:\n• Thorough examination of the topic\n• Balanced perspective\n• Actionable insights`,
                 claude: `Thank you for your question about: "${prompt}"\n\nClaude offers a thoughtful response that prioritizes helpfulness and accuracy. I aim to provide clear, well-structured information that directly addresses your needs.\n\nConsiderations:\n• Ethical implications\n• Practical applications\n• Long-term impact`,
@@ -828,43 +367,16 @@
                 mistral: `Response to: "${prompt}"\n\nMistral provides efficient, high-quality responses with a focus on performance and accuracy.\n\nFeatures:\n• Fast inference\n• Strong coding capabilities\n• Multilingual support`
             };
 
-            const response = responses[aiId] || 'Response generated successfully!';
-            const contentDiv = document.querySelector(`#response-${aiId} .ai-content`);
-            contentDiv.textContent = response;
-            
-            return response;
+            contentDiv.textContent = responses[aiId] || 'Response generated successfully!';
         }
 
-        // Data persistence - Using cookies as an alternative to localStorage
-        function saveData(key, value) {
-            // Store in memory for current session
-            if (!window.appData) window.appData = {};
-            window.appData[key] = value;
-            
-            // Also save to cookie for persistence (simplified version)
-            document.cookie = `${encodeURIComponent(key)}=${encodeURIComponent(value)};path=/;max-age=31536000`;
-        }
-
-        function getData(key) {
-            // First check memory
-            if (window.appData && window.appData[key]) {
-                return window.appData[key];
+        // Allow Enter key to submit (with Shift+Enter for new line)
+        promptInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendBtn.click();
             }
-            
-            // Then check cookies
-            const cookies = document.cookie.split(';');
-            for (let cookie of cookies) {
-                const [cookieKey, cookieValue] = cookie.trim().split('=');
-                if (decodeURIComponent(cookieKey) === key) {
-                    const value = decodeURIComponent(cookieValue);
-                    // Store in memory too
-                    if (!window.appData) window.appData = {};
-                    window.appData[key] = value;
-                    return value;
-                }
-            }
-            return '';
-        }
+        });
     </script>
 </body>
 </html>
